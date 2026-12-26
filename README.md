@@ -172,7 +172,7 @@ A personal/local dev repo (see branch `dee`) pins specific — sometimes intenti
 
 ## The real proof
 
-This registry has been moved by the live loop, not by hand:
+This registry has been moved by the live loop, not manually:
 
 - **`skill/ui-modularity@1.0.0`** was minted from CAPSULE's **own** build session — capsule
   `CAP-SESSION-1a6fcc9b` (session `1a6fcc9b`, project `relay`), distilled locally on `qwen2.5-coder:14b` —
